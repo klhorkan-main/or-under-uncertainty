@@ -1,5 +1,7 @@
 # Operations research under uncertainty
 
+[![tests](https://github.com/klhorkan-main/or-under-uncertainty/actions/workflows/tests.yml/badge.svg)](https://github.com/klhorkan-main/or-under-uncertainty/actions/workflows/tests.yml)
+
 Three planning problems where you have to commit before you know the outcome: how many servers to run, how much stock to order, and where to send ships. Each policy is tuned on one stretch of synthetic data and scored on another, across many randomly generated problems ("worlds").
 
 | Study | Comparison | Change [95% interval] | Worlds |
