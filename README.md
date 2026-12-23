@@ -19,7 +19,7 @@ Every policy except the constant one uses square-root staffing: $k = \lceil m + 
 
 ![Cost per day by staffing policy](figures/staffing.png)
 
-The adaptive policy costs 5.9% more than one that knows the true arrival rate. It also does about as well on new days as on the days it was tuned on (1.1% worse). The calendar policy does 23% worse on new days, because a few very busy days drive its cost and four weeks of tuning may not contain one.
+The adaptive policy costs 5.9% more than one that knows the true arrival rate. It also does about as well on new days as on the days it was tuned on (1.1% worse). The calendar policy does 23% worse on new days, probably because its few busiest days cost many times a normal day, and four weeks of tuning may not contain one.
 
 ## Ordering in a supply chain
 
