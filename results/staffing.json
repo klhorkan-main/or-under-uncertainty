@@ -1,0 +1,1089 @@
+{
+ "study": "staffing",
+ "seeds": [
+  1000,
+  1039
+ ],
+ "worlds": [
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 23653.095734126953
+   },
+   "constant": {
+    "setting": 32.0,
+    "validation": 1600.6041666666117,
+    "test": 1866.9221230158078
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 926.5416666666723,
+    "test": 1574.795138888891
+   },
+   "adaptive": {
+    "setting": 1.25,
+    "validation": 820.5922619047658,
+    "test": 864.5868055555601
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 782.9136904761936,
+    "test": 809.9523809523862
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 9804.68998015874
+   },
+   "constant": {
+    "setting": 20.0,
+    "validation": 1066.1249999999543,
+    "test": 1650.9508928570972
+   },
+   "calendar": {
+    "setting": 1.5,
+    "validation": 684.6547619047598,
+    "test": 754.778273809522
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 653.6994047619074,
+    "test": 664.8169642857168
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 628.7842261904777,
+    "test": 633.2098214285742
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 19945.181051587322
+   },
+   "constant": {
+    "setting": 30.0,
+    "validation": 1564.328869047619,
+    "test": 1534.3045634920632
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 848.5744047619088,
+    "test": 856.8571428571469
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 743.0535714285759,
+    "test": 729.6329365079373
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 703.7812500000033,
+    "test": 690.7346230158748
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 19784.283730158728
+   },
+   "constant": {
+    "setting": 35.0,
+    "validation": 1759.389880952484,
+    "test": 2262.3730158731296
+   },
+   "calendar": {
+    "setting": 1.75,
+    "validation": 1064.7425595238165,
+    "test": 1123.0119047619094
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 940.6547619047661,
+    "test": 970.4533730158754
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 906.285714285721,
+    "test": 922.3576388888947
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 17778.658234127008
+   },
+   "constant": {
+    "setting": 29.0,
+    "validation": 1499.0788690474908,
+    "test": 2038.4047619046435
+   },
+   "calendar": {
+    "setting": 1.5,
+    "validation": 881.2827380952389,
+    "test": 1224.1860119047608
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 763.6636904761905,
+    "test": 766.7624007936474
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 734.1770833333312,
+    "test": 736.3472222222221
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 21116.408730158717
+   },
+   "constant": {
+    "setting": 40.0,
+    "validation": 1983.407738095096,
+    "test": 1937.7787698411207
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 988.8422619047487,
+    "test": 1010.2842261904625
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 826.2351190476309,
+    "test": 818.3616071428658
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 768.910714285713,
+    "test": 772.5069444444476
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 33569.04662698413
+   },
+   "constant": {
+    "setting": 47.0,
+    "validation": 2379.3005952381973,
+    "test": 2329.7132936508724
+   },
+   "calendar": {
+    "setting": 3.0,
+    "validation": 1393.7083333333592,
+    "test": 1443.1001984127256
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 1133.017857142858,
+    "test": 1155.0243055555454
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 1062.2991071428598,
+    "test": 1058.8065476190434
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 32319.418154761912
+   },
+   "constant": {
+    "setting": 34.0,
+    "validation": 1673.4627976189513,
+    "test": 2151.180555555466
+   },
+   "calendar": {
+    "setting": 3.0,
+    "validation": 1183.967261904771,
+    "test": 1210.9995039682615
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 862.294642857134,
+    "test": 888.8040674603151
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 813.1235119047591,
+    "test": 843.7628968254011
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 34030.732142857196
+   },
+   "constant": {
+    "setting": 40.0,
+    "validation": 2015.1190476189236,
+    "test": 2834.3516865077945
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 1008.2187500000089,
+    "test": 2365.1210317460404
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 871.138392857138,
+    "test": 817.9474206349171
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 833.3794642857063,
+    "test": 782.8288690476174
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 20068.34077380952
+   },
+   "constant": {
+    "setting": 39.0,
+    "validation": 1933.6205357144388,
+    "test": 2063.5892857144527
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1147.729166666679,
+    "test": 1199.052579365091
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 1003.6860119047587,
+    "test": 963.4270833333348
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 943.1845238095201,
+    "test": 904.8115079365131
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 21561.200396825432
+   },
+   "constant": {
+    "setting": 35.0,
+    "validation": 1947.848214285819,
+    "test": 1788.7638888890037
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 925.7306547619066,
+    "test": 879.6309523809545
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 768.0803571428557,
+    "test": 725.5639880952336
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 716.7767857142771,
+    "test": 688.1949404761826
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 22980.723214285714
+   },
+   "constant": {
+    "setting": 41.0,
+    "validation": 2030.1785714286812,
+    "test": 2139.641865079465
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 1291.7500000000139,
+    "test": 1345.7936507936615
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 1148.9925595238128,
+    "test": 1164.1626984127065
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 1084.5803571428592,
+    "test": 1094.8075396825454
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 27845.571428571395
+   },
+   "constant": {
+    "setting": 41.0,
+    "validation": 2047.248511904872,
+    "test": 2302.034226190571
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 1146.008928571427,
+    "test": 2189.9970238095207
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 952.047619047631,
+    "test": 938.8000992063472
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 905.8110119047594,
+    "test": 893.1468253968217
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 15313.16071428574
+   },
+   "constant": {
+    "setting": 29.0,
+    "validation": 1418.1681547617693,
+    "test": 1499.963293650666
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 817.6919642857125,
+    "test": 867.3417658730108
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 725.0431547619103,
+    "test": 786.3546626984162
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 687.7068452380992,
+    "test": 737.8621031746117
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 32809.708829365125
+   },
+   "constant": {
+    "setting": 61.0,
+    "validation": 3055.3303571428373,
+    "test": 2946.8318452380786
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 1632.6502976190604,
+    "test": 1578.3769841269948
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 1221.492559523804,
+    "test": 1255.9508928571438
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 1137.611607142863,
+    "test": 1142.8685515873076
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 16470.256944444456
+   },
+   "constant": {
+    "setting": 30.0,
+    "validation": 1563.294642857143,
+    "test": 2833.7911706349223
+   },
+   "calendar": {
+    "setting": 1.25,
+    "validation": 943.1369047618956,
+    "test": 1268.343253968239
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 879.9285714285767,
+    "test": 941.0565476190501
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 848.568452380958,
+    "test": 899.7232142857167
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 21678.621527777763
+   },
+   "constant": {
+    "setting": 33.0,
+    "validation": 1640.5133928572634,
+    "test": 1638.1200396826603
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 935.4389880952341,
+    "test": 955.2480158730124
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 742.5565476190513,
+    "test": 822.5709325396836
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 710.1860119047642,
+    "test": 789.6517857142879
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 15396.934523809468
+   },
+   "constant": {
+    "setting": 35.0,
+    "validation": 1879.8571428572486,
+    "test": 1967.7996031746875
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1011.1592261904864,
+    "test": 997.0029761904873
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 822.8392857142927,
+    "test": 820.1488095238149
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 782.7842261904746,
+    "test": 779.6304563492123
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 20305.341269841298
+   },
+   "constant": {
+    "setting": 26.0,
+    "validation": 1280.6904761905464,
+    "test": 1427.4890873016507
+   },
+   "calendar": {
+    "setting": 2.75,
+    "validation": 918.3883928571279,
+    "test": 874.9270833333193
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 727.4910714285805,
+    "test": 743.736607142866
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 696.3869047619119,
+    "test": 700.5004960317564
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 20200.89980158733
+   },
+   "constant": {
+    "setting": 32.0,
+    "validation": 1627.6354166666163,
+    "test": 2085.4226190475806
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 941.2514880952285,
+    "test": 1233.3323412698358
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 843.1369047619104,
+    "test": 865.4414682539665
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 803.3065476190567,
+    "test": 824.0739087301633
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 19149.02033730162
+   },
+   "constant": {
+    "setting": 44.0,
+    "validation": 2195.205357142615,
+    "test": 2131.3432539680107
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 1223.833333333337,
+    "test": 1190.5590277777817
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 1046.4032738095277,
+    "test": 1030.8814484126983
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 993.7559523809539,
+    "test": 967.9608134920619
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 17154.01190476189
+   },
+   "constant": {
+    "setting": 40.0,
+    "validation": 1978.1860119046203,
+    "test": 2152.99702380938
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 1239.7217261904968,
+    "test": 1535.3085317460514
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 1065.3229166666642,
+    "test": 1053.0982142857172
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 997.1904761904681,
+    "test": 984.6825396825393
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 23344.356646825403
+   },
+   "constant": {
+    "setting": 45.0,
+    "validation": 2234.0773809523816,
+    "test": 2369.3070436507937
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1508.7470238095136,
+    "test": 1485.493055555545
+   },
+   "adaptive": {
+    "setting": 1.25,
+    "validation": 1210.4895833333342,
+    "test": 1247.1552579365057
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 1165.081845238098,
+    "test": 1120.9320436507946
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 12829.410714285701
+   },
+   "constant": {
+    "setting": 29.0,
+    "validation": 1498.9211309522495,
+    "test": 1444.3526785712882
+   },
+   "calendar": {
+    "setting": 1.5,
+    "validation": 883.8482142857137,
+    "test": 940.0124007936489
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 817.2961309523869,
+    "test": 848.9841269841281
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 786.090773809524,
+    "test": 805.2872023809583
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 19765.853670634893
+   },
+   "constant": {
+    "setting": 33.0,
+    "validation": 1669.397321428692,
+    "test": 1804.0486111112182
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 900.9494047619144,
+    "test": 1213.212797619058
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 762.8080357142887,
+    "test": 787.684523809528
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 726.4047619047612,
+    "test": 746.6145833333364
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 46095.57688492057
+   },
+   "constant": {
+    "setting": 51.0,
+    "validation": 2613.5997023810114,
+    "test": 4047.670634920709
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 1275.3720238095393,
+    "test": 3194.3878968254016
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 1035.71874999999,
+    "test": 1091.4717261904716
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 973.8616071428504,
+    "test": 1022.3958333333302
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 25626.89285714282
+   },
+   "constant": {
+    "setting": 39.0,
+    "validation": 1939.3273809525301,
+    "test": 1925.3730158731698
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 1157.1547619047615,
+    "test": 1135.4300595238096
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 1004.0386904761887,
+    "test": 962.9702380952373
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 951.9613095238184,
+    "test": 903.766865079365
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 14287.388888888885
+   },
+   "constant": {
+    "setting": 29.0,
+    "validation": 1474.6413690475003,
+    "test": 1490.4097222221005
+   },
+   "calendar": {
+    "setting": 1.75,
+    "validation": 824.369047619042,
+    "test": 823.0902777777718
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 759.2752976190544,
+    "test": 763.1547619047665
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 718.8125000000091,
+    "test": 727.1383928571489
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 26462.0471230159
+   },
+   "constant": {
+    "setting": 37.0,
+    "validation": 1851.296130952443,
+    "test": 1836.8943452381586
+   },
+   "calendar": {
+    "setting": 2.75,
+    "validation": 1096.232142857154,
+    "test": 1077.2242063492185
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 864.2916666666727,
+    "test": 818.2996031746056
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 818.0848214285792,
+    "test": 777.022321428576
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 53998.18303571432
+   },
+   "constant": {
+    "setting": 49.0,
+    "validation": 2483.8958333332334,
+    "test": 2367.7286706348
+   },
+   "calendar": {
+    "setting": 3.75,
+    "validation": 1501.857142857134,
+    "test": 1468.4722222222122
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 991.6889880952465,
+    "test": 1060.390376984134
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 936.6904761904788,
+    "test": 1005.9151785714338
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 11901.090773809536
+   },
+   "constant": {
+    "setting": 28.0,
+    "validation": 1447.157738095289,
+    "test": 1489.9176587302184
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 838.2842261904729,
+    "test": 841.6165674603144
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 685.6369047619133,
+    "test": 687.2559523809626
+   },
+   "oracle": {
+    "setting": 1.5,
+    "validation": 661.1860119047694,
+    "test": 666.2490079365159
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 28103.659226190477
+   },
+   "constant": {
+    "setting": 46.0,
+    "validation": 2282.302083333518,
+    "test": 2308.7614087303546
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1313.5669642857142,
+    "test": 1272.0396825396783
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 1073.194940476195,
+    "test": 1047.7832341269932
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 997.787202380964,
+    "test": 996.8308531746093
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 10184.828373015873
+   },
+   "constant": {
+    "setting": 27.0,
+    "validation": 1392.608630952325,
+    "test": 1466.2633928570951
+   },
+   "calendar": {
+    "setting": 1.5,
+    "validation": 854.2901785714164,
+    "test": 933.4890873015776
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 809.1086309523804,
+    "test": 791.9047619047666
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 763.0014880952455,
+    "test": 753.3839285714337
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 40833.648809523824
+   },
+   "constant": {
+    "setting": 56.0,
+    "validation": 2741.633928571556,
+    "test": 2709.4851190477457
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1457.9464285714325,
+    "test": 1394.755456349212
+   },
+   "adaptive": {
+    "setting": 2.0,
+    "validation": 1126.1622023809527,
+    "test": 1098.488591269845
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 1038.1190476190525,
+    "test": 1027.5952380952385
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 21142.888888888865
+   },
+   "constant": {
+    "setting": 25.0,
+    "validation": 1260.702380952376,
+    "test": 1886.3789682539673
+   },
+   "calendar": {
+    "setting": 2.0,
+    "validation": 777.9687500000157,
+    "test": 1416.773313492078
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 626.5223214285742,
+    "test": 685.5158730158795
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 615.1592261904774,
+    "test": 664.982142857147
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 30893.69742063491
+   },
+   "constant": {
+    "setting": 36.0,
+    "validation": 1862.052083333211,
+    "test": 1890.8928571426918
+   },
+   "calendar": {
+    "setting": 2.25,
+    "validation": 1016.1205357142866,
+    "test": 1498.0183531746052
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 855.785714285724,
+    "test": 858.9439484127063
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 804.5208333333345,
+    "test": 818.7738095238135
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 26497.419146825367
+   },
+   "constant": {
+    "setting": 49.0,
+    "validation": 2522.8660714284792,
+    "test": 2409.243551587185
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1207.4360119047465,
+    "test": 1182.6369047618887
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 898.0386904761846,
+    "test": 934.4999999999943
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 857.5491071428504,
+    "test": 872.7996031745936
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 22957.241567460373
+   },
+   "constant": {
+    "setting": 48.0,
+    "validation": 2417.349702381189,
+    "test": 2339.4627976192905
+   },
+   "calendar": {
+    "setting": 2.5,
+    "validation": 1417.0937499999889,
+    "test": 1347.5133928571263
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 1256.0446428571474,
+    "test": 1135.6879960317497
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 1167.1175595238049,
+    "test": 1071.8462301587317
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 54747.35367063495
+   },
+   "constant": {
+    "setting": 52.0,
+    "validation": 2723.586309523952,
+    "test": 3400.6443452382396
+   },
+   "calendar": {
+    "setting": 2.75,
+    "validation": 1496.0684523809537,
+    "test": 1945.2157738095154
+   },
+   "adaptive": {
+    "setting": 1.75,
+    "validation": 1169.6904761904768,
+    "test": 1189.7013888888932
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 1085.7261904761933,
+    "test": 1115.825892857147
+   }
+  },
+  {
+   "calendar_no_margin": {
+    "setting": 0.0,
+    "validation": null,
+    "test": 16642.111607142866
+   },
+   "constant": {
+    "setting": 30.0,
+    "validation": 1545.324404761905,
+    "test": 2585.3883928571436
+   },
+   "calendar": {
+    "setting": 1.5,
+    "validation": 827.1547619047694,
+    "test": 1915.12698412699
+   },
+   "adaptive": {
+    "setting": 1.5,
+    "validation": 763.9285714285755,
+    "test": 799.5977182539702
+   },
+   "oracle": {
+    "setting": 1.25,
+    "validation": 719.8616071428598,
+    "test": 760.753968253974
+   }
+  }
+ ]
+}

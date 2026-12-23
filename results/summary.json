@@ -1,0 +1,234 @@
+{
+ "main": {
+  "staffing_adaptive_vs_calendar_pct": {
+   "mean": -25.995169933932733,
+   "ci_low": -30.9545754385888,
+   "ci_high": -21.406656785788535,
+   "share_positive": 0.0,
+   "worlds": 40
+  },
+  "ordering_chain_profit_pct": {
+   "mean": 7.14902048970029,
+   "ci_low": 7.0201057605796064,
+   "ci_high": 7.279244585769658,
+   "share_positive": 1.0,
+   "worlds": 200
+  },
+  "ordering_retailer_profit_pct": {
+   "mean": -11.9458709155783,
+   "ci_low": -12.228589805897457,
+   "ci_high": -11.664928823269912,
+   "share_positive": 0.0,
+   "worlds": 200
+  },
+  "fleet_lookahead_vs_exact_pct": {
+   "mean": 1.8554588906871885,
+   "ci_low": 1.3376378791928898,
+   "ci_high": 2.40294584627647,
+   "share_positive": 0.875,
+   "worlds": 40
+  }
+ },
+ "descriptive": {
+  "staffing_cost_per_day": {
+   "calendar_no_margin": 24231.223883928575,
+   "constant": 2133.8997519841323,
+   "calendar": 1319.0639012896834,
+   "adaptive": 914.9268353174624,
+   "oracle": 862.9133680555582
+  },
+  "staffing_test_over_validation_pct": {
+   "constant": {
+    "mean": 13.824302676103397,
+    "ci_low": 7.548586487751297,
+    "ci_high": 20.904991822803368,
+    "share_positive": 0.65,
+    "worlds": 40
+   },
+   "calendar": {
+    "mean": 22.96344293297008,
+    "ci_low": 11.392204025088777,
+    "ci_high": 36.33966048179533,
+    "share_positive": 0.65,
+    "worlds": 40
+   },
+   "adaptive": {
+    "mean": 1.1398722166655018,
+    "ci_low": -0.17690094259272368,
+    "ci_high": 2.481975299894082,
+    "share_positive": 0.625,
+    "worlds": 40
+   },
+   "oracle": {
+    "mean": 0.8204669146939711,
+    "ci_low": -0.4254543605652848,
+    "ci_high": 2.072337809269828,
+    "share_positive": 0.6,
+    "worlds": 40
+   }
+  },
+  "staffing_settings": {
+   "calendar": [
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.75
+   ],
+   "adaptive": [
+    1.25,
+    1.5,
+    1.75,
+    2.0
+   ],
+   "oracle": [
+    1.25,
+    1.5
+   ]
+  },
+  "staffing_adaptive_vs_oracle_pct": {
+   "mean": 5.854514424811998,
+   "ci_low": 5.393594832150147,
+   "ci_high": 6.341178687060489,
+   "share_positive": 1.0,
+   "worlds": 40
+  },
+  "ordering_profit_per_day": {
+   "pooled_mean": {
+    "retailers": 6262.1884387206355,
+    "distributors": 3427.1076244689343,
+    "plants": 2450.235903335993,
+    "chain": 12139.531966525563
+   },
+   "seasonal_mean": {
+    "retailers": 6710.650963130661,
+    "distributors": 3414.3550037315495,
+    "plants": 2441.8507671066345,
+    "chain": 12566.856733968845
+   },
+   "seasonal_retailer_fractile": {
+    "retailers": 6699.015268784927,
+    "distributors": 3346.4762643230933,
+    "plants": 2393.316968704515,
+    "chain": 12438.808501812535
+   },
+   "seasonal_chain_fractile": {
+    "retailers": 5963.72495698914,
+    "distributors": 4290.789567636882,
+    "plants": 3068.548463863177,
+    "chain": 13323.062988489199
+   },
+   "smooth_retailer_fractile": {
+    "retailers": 6686.314822884398,
+    "distributors": 3348.5400477770995,
+    "plants": 2394.759629147797,
+    "chain": 12429.614499809295
+   },
+   "smooth_chain_fractile": {
+    "retailers": 5891.110829688168,
+    "distributors": 4330.837243981589,
+    "plants": 3097.1347816058314,
+    "chain": 13319.082855275585
+   },
+   "oracle": {
+    "retailers": 5847.887073340111,
+    "distributors": 4379.6597535295805,
+    "plants": 3132.127084678639,
+    "chain": 13359.67391154833
+   },
+   "tuned": {
+    "retailers": 5834.958952253007,
+    "distributors": 4366.488313522321,
+    "plants": 3122.6621152690273,
+    "chain": 13324.109381044356
+   }
+  },
+  "ordering_smooth_vs_seasonal_pct": {
+   "mean": -0.029923490408602205,
+   "ci_low": -0.038376364536439764,
+   "ci_high": -0.02136294499856448,
+   "share_positive": 0.315,
+   "worlds": 200
+  },
+  "ordering_tuned_vs_theory_pct": {
+   "mean": 0.0362912545344134,
+   "ci_low": 0.02566150055316802,
+   "ci_high": 0.04662566659594744,
+   "share_positive": 0.74,
+   "worlds": 200
+  },
+  "ordering_tuned_fractiles": {
+   "0.4": 0,
+   "0.5": 0,
+   "0.6": 0,
+   "0.7": 0,
+   "0.8": 0,
+   "0.85": 38,
+   "0.9": 161,
+   "0.95": 1,
+   "0.98": 0
+  },
+  "fleet_profit_per_quarter": {
+   "one_stop_greedy": 21.920758069016703,
+   "two_stop_greedy": 28.619769922806746,
+   "two_stop_exact": 31.940017667310542,
+   "lookahead": 32.513079186733236,
+   "true_distributions": 32.768777498531875
+  },
+  "fleet_late_share": {
+   "one_stop_greedy": 0.032113215706683504,
+   "two_stop_greedy": 0.2511617165805981,
+   "two_stop_exact": 0.19008851257393028,
+   "lookahead": 0.12163500213775005,
+   "true_distributions": 0.11965520761210299
+  },
+  "fleet_exact_vs_greedy_pct": {
+   "mean": 12.077618437545812,
+   "ci_low": 10.324192470545308,
+   "ci_high": 13.963084943046809,
+   "share_positive": 1.0,
+   "worlds": 40
+  },
+  "fleet_two_stops_vs_one_pct": {
+   "mean": 35.264059041083236,
+   "ci_low": 28.080959364363373,
+   "ci_high": 43.982807153078944,
+   "share_positive": 1.0,
+   "worlds": 40
+  },
+  "fleet_planned_over_actual_pct": {
+   "one_stop_greedy": {
+    "mean": 3.4080948597319263,
+    "ci_low": 2.106483420779331,
+    "ci_high": 4.741799976827047,
+    "share_positive": 0.75,
+    "worlds": 40
+   },
+   "two_stop_greedy": {
+    "mean": 1.0756084031264546,
+    "ci_low": 0.41966973088369297,
+    "ci_high": 1.7259264175873688,
+    "share_positive": 0.75,
+    "worlds": 40
+   },
+   "two_stop_exact": {
+    "mean": 1.2919283622181532,
+    "ci_low": 0.6853979616900029,
+    "ci_high": 1.8865161219416944,
+    "share_positive": 0.725,
+    "worlds": 40
+   },
+   "lookahead": {
+    "mean": 1.6414082017131435,
+    "ci_low": 1.0238985677660666,
+    "ci_high": 2.26833979837582,
+    "share_positive": 0.85,
+    "worlds": 40
+   }
+  }
+ }
+}
