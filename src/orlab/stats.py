@@ -16,13 +16,14 @@ def bootstrap_ci(values, level=0.95, n_boot=10_000, seed=0):
 
 
 def summarize(values):
-    """Mean, 95% interval and share of worlds above zero."""
+    """Mean, 95% interval, median and share of worlds above zero."""
     values = np.asarray(values, dtype=float)
     low, high = bootstrap_ci(values)
     return {
         "mean": float(values.mean()),
         "ci_low": low,
         "ci_high": high,
+        "median": float(np.median(values)),
         "share_positive": float((values > 0).mean()),
         "worlds": len(values),
     }

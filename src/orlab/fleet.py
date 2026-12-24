@@ -148,6 +148,28 @@ def pick_greedy(trips, ships, late_price=0.0):
     return tuple(chosen)
 
 
+def pick_greedy_by_port(trips, ships, charges=np.linspace(0, 1, 11)):
+    """Greedy, but each trip pays for the ports it uses up.
+
+    A port costs `charge` times the profit of serving it alone. The best of
+    several charges is kept, judged on the planner's own estimates. Added after
+    the held-out run as a tougher baseline (see scripts/posthoc.py).
+    """
+    alone = {t.route[0]: max(t.profit, 0.0) for t in trips if len(t.route) == 1}
+    plans = []
+    for charge in charges:
+        chosen, used = [], set()
+        ranked = sorted(trips, key=lambda t: t.profit - charge * sum(alone[p] for p in t.route), reverse=True)
+        for trip in ranked:
+            if len(chosen) == ships:
+                break
+            if trip.profit > 0 and used.isdisjoint(trip.route):
+                chosen.append(trip)
+                used.update(trip.route)
+        plans.append(tuple(chosen))
+    return max(plans, key=lambda plan: sum(t.profit for t in plan))
+
+
 def pick_exact(trips, ships, late_price=0.0):
     """Best set of trips that share no port, by integer programming."""
     if ships == 0:

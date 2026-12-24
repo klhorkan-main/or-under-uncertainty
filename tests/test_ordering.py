@@ -89,6 +89,23 @@ def test_rules_never_see_the_month_they_order_for(world):
     assert seen == [(48 + m, m) for m in range(12)]
 
 
+def test_tuning_does_not_depend_on_the_test_year(monkeypatch):
+    before = od.run_world(3)["tuned"]
+    original = od.make_world
+
+    def other_test_year(rng):
+        world = original(rng)
+        demand = world.demand.copy()
+        demand[4] *= 0.2  # year 5, the test year
+        return replace(world, demand=demand)
+
+    monkeypatch.setattr(od, "make_world", other_test_year)
+    after = od.run_world(3)["tuned"]
+    assert after["setting"] == before["setting"]
+    assert after["validation"] == before["validation"]
+    assert after["test"] != before["test"]
+
+
 def test_smooth_quantile_recovers_a_clean_wave():
     t = np.arange(36)
     mean = 100 + 20 * np.cos(2 * np.pi * t / 12)

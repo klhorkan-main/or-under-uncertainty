@@ -33,6 +33,13 @@ def test_exact_selection_matches_brute_force(seed):
     assert total(chosen, price) >= total(fl.pick_greedy(trips, ships, price), price) - 1e-9
 
 
+def test_greedy_by_port_beats_highest_profit_first():
+    # The two-stop trip has the highest profit but blocks two good single stops.
+    trips = [fl.Trip((1,), 1, 5.0, 0), fl.Trip((2,), 1, 5.0, 0), fl.Trip((1, 2), 1, 6.0, 0)]
+    assert total(fl.pick_greedy(trips, 2), 0) == 6
+    assert total(fl.pick_greedy_by_port(trips, 2), 0) == total(fl.pick_exact(trips, 2), 0) == 10
+
+
 def test_trip_profit_by_hand():
     demand, margin = np.array([[1.0, 0.3]]), np.array([[5.0, 8.0]])
     profit = fl.trip_profit(demand, margin, np.array([50.0]), load=1.5)
